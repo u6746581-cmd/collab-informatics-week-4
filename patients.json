@@ -1,3 +1,4 @@
+
 {
   "clinic": {
     "name": "Riverside",
@@ -12,6 +13,7 @@
           "phone": "555-0142",
           "preferredLanguage": "Thai"
         },
+        "allergies": ["penicillin", "latex"],
         "observations": [
           { "code": "HR", "value": 118, "unit": "bpm" },
           { "code": "TEMP", "value": 39.1, "unit": "°C" }
@@ -27,9 +29,10 @@
           "phone": "999-6767",
           "preferredLanguage": "Japanese"
         },
+        "allergies": [],
         "observations": [
           { "code": "HR", "value": 120, "unit": "bpm" },
-          { "code": "TEMP", "value": 22, "unit": "°C" },
+          { "code": "TEMP", "value": 22, "unit": "°C" }
         ]
       }
     ]
