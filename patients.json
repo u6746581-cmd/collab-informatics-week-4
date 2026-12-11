@@ -16,6 +16,21 @@
           { "code": "HR", "value": 118, "unit": "bpm" },
           { "code": "TEMP", "value": 39.1, "unit": "°C" }
         ]
+      },
+      {
+        "id": "P-102",
+        "status": "stable",
+        "name": "Gojo",
+        "ward": "Emergency",
+        "condition": "Internal Bleeding",
+        "contact": {
+          "phone": "999-6767",
+          "preferredLanguage": "Japanese"
+        },
+        "observations": [
+          { "code": "HR", "value": 120, "unit": "bpm" },
+          { "code": "TEMP", "value": 22, "unit": "°C" }
+        ]
       }
     ]
   }
