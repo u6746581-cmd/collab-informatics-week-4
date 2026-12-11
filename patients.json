@@ -29,7 +29,7 @@
         },
         "observations": [
           { "code": "HR", "value": 120, "unit": "bpm" },
-          { "code": "TEMP", "value": 22, "unit": "°C" }
+          { "code": "TEMP", "value": 22, "unit": "°C" },
         ]
       }
     ]
